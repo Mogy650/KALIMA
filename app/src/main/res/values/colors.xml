@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="obsidian_bg">#FF0A0810</color>
+    <color name="amethyst_primary">#FFA855F7</color>
+    <color name="orchid_light">#FFC084FC</color>
+    <color name="deep_plum">#FF2E1065</color>
+    <color name="pearl_light">#FFF8F5FF</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

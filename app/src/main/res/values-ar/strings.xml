@@ -1,0 +1,157 @@
+<resources>
+    <string name="app_name">كلمة</string>
+    <string name="brand_subtitle">كلمات تبقى في القلب</string>
+
+    <!-- Bottom navigation -->
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_categories">الأقسام</string>
+    <string name="nav_search">بحث</string>
+    <string name="nav_favorites">المفضلة</string>
+    <string name="nav_settings">الإعدادات</string>
+
+    <!-- Splash -->
+    <string name="splash_tagline">اقتباسات وحالات عربية مختارة بعناية</string>
+
+    <!-- Home -->
+    <string name="home_greeting">اكتشف الإلهام</string>
+    <string name="home_quote_of_the_day">اقتباس اليوم</string>
+    <string name="home_browse_categories">الأقسام</string>
+    <string name="home_see_all">عرض الكل</string>
+    <string name="home_trending_quotes">مختارات مميزة</string>
+    <string name="home_design_card">تصميم</string>
+    <string name="home_next_quote">اقتباس آخر</string>
+    <string name="home_open_settings">الإعدادات</string>
+    <string name="home_quote_count">%1$d اقتباس</string>
+
+    <!-- Categories -->
+    <string name="categories_title">الأقسام</string>
+    <string name="categories_subtitle">اختر حالتك واستكشف أجمل الكلمات العربية</string>
+    <string name="cat_love">حب ورومانسية</string>
+    <string name="cat_sadness">حزن وفراق</string>
+    <string name="cat_pride">كبرياء وثقة</string>
+    <string name="cat_friendship">صداقة</string>
+    <string name="cat_wisdom">حكمة وحياة</string>
+    <string name="cat_religious">دينية وروحانية</string>
+    <string name="cat_statuses">حالات واتساب قصيرة</string>
+    <string name="cat_motivation">تحفيز وطموح</string>
+
+    <!-- Quotes List -->
+    <string name="quotes_back">رجوع</string>
+    <string name="quotes_empty">لا توجد اقتباسات في هذا القسم حالياً.</string>
+    <string name="quotes_loading">جارٍ تحميل الاقتباسات…</string>
+
+    <!-- Quote actions -->
+    <string name="action_copy">نسخ</string>
+    <string name="action_copied">تم نسخ الاقتباس إلى الحافظة</string>
+    <string name="action_share">مشاركة</string>
+    <string name="action_favorite">إضافة للمفضلة</string>
+    <string name="action_unfavorite">إزالة من المفضلة</string>
+    <string name="action_design">تصميم</string>
+    <string name="action_added_favorite">تمت الإضافة إلى المفضلة</string>
+    <string name="action_removed_favorite">تمت الإزالة من المفضلة</string>
+    <string name="share_quote_chooser">مشاركة الاقتباس</string>
+    <string name="share_footer">عبر تطبيق كلمة — KALIMA</string>
+
+    <!-- Quote Details -->
+    <string name="detail_title">تفاصيل الاقتباس</string>
+    <string name="detail_word_count">%1$d كلمات</string>
+    <string name="detail_design_image">تصميم كصورة</string>
+    <string name="detail_previous">السابق</string>
+    <string name="detail_next">التالي</string>
+    <string name="detail_more_in_category">المزيد من نفس القسم</string>
+    <string name="detail_open_category">عرض القسم</string>
+    <string name="detail_not_found">لم يتم العثور على الاقتباس.</string>
+
+    <!-- Favorites -->
+    <string name="favorites_title">المفضلة</string>
+    <string name="favorites_subtitle">%1$d اقتباس محفوظ</string>
+    <string name="favorites_empty_title">قائمة المفضلة فارغة</string>
+    <string name="favorites_empty_body">اضغط على أيقونة القلب بجانب أي اقتباس لحفظه هنا والوصول إليه بسهولة.</string>
+    <string name="favorites_explore_cta">استكشف الاقتباسات</string>
+
+    <!-- Search -->
+    <string name="search_title">البحث</string>
+    <string name="search_placeholder">ابحث عن كلمة أو موضوع أو شعور…</string>
+    <string name="search_clear">مسح البحث</string>
+    <string name="search_all">الكل</string>
+    <string name="search_results_count">%1$d نتيجة</string>
+    <string name="search_empty_title">لا توجد نتائج مطابقة</string>
+    <string name="search_empty_body">جرّب كلمة أخرى أو أزل تصفية القسم.</string>
+    <string name="search_suggestions">كلمات مقترحة</string>
+
+    <!-- Quote Designer -->
+    <string name="designer_title">مصمم الاقتباسات</string>
+    <string name="designer_tab_bg">الخلفية</string>
+    <string name="designer_tab_font">الخط</string>
+    <string name="designer_tab_color">اللون</string>
+    <string name="designer_tab_size">الحجم</string>
+    <string name="designer_font_size">حجم الخط</string>
+    <string name="designer_line_height">تباعد الأسطر</string>
+    <string name="designer_align">المحاذاة</string>
+    <string name="designer_align_center">وسط</string>
+    <string name="designer_align_right">يمين</string>
+    <string name="designer_align_left">يسار</string>
+    <string name="designer_watermark">علامة كلمة المائية</string>
+    <string name="designer_edit_text">تعديل النص</string>
+    <string name="designer_edit_hint">اكتب أو عدّل الاقتباس العربي…</string>
+    <string name="designer_done">تطبيق</string>
+    <string name="designer_cancel">إلغاء</string>
+    <string name="designer_save">حفظ الصورة</string>
+    <string name="designer_share">مشاركة الصورة</string>
+    <string name="designer_saved_success">تم الحفظ في المعرض (Pictures/KALIMA)</string>
+    <string name="designer_save_error">تعذّر حفظ الصورة، حاول مرة أخرى.</string>
+    <string name="designer_share_error">تعذّر تجهيز الصورة للمشاركة.</string>
+    <string name="designer_saving">جارٍ الحفظ…</string>
+    <string name="designer_font_amiri">أميري</string>
+    <string name="designer_font_cairo">القاهرة</string>
+    <string name="designer_font_tajawal">تجوال</string>
+    <string name="designer_font_kufi">ريم كوفي</string>
+    <string name="designer_font_naskh">نسخ</string>
+    <string name="designer_bg_obsidian">أوبسيديان</string>
+    <string name="designer_bg_cosmos">كوني</string>
+    <string name="designer_bg_arch">قوس الليل</string>
+    <string name="designer_bg_silk">حرير بنفسجي</string>
+    <string name="designer_bg_desert">غسق الصحراء</string>
+    <string name="designer_bg_plum">أرجواني ملكي</string>
+    <string name="designer_bg_midnight">منتصف الليل</string>
+    <string name="designer_bg_champagne">عاجي دافئ</string>
+    <string name="designer_bg_emerald">زمردي داكن</string>
+
+    <!-- Settings -->
+    <string name="settings_title">الإعدادات</string>
+    <string name="settings_appearance">المظهر</string>
+    <string name="settings_theme">نمط الألوان</string>
+    <string name="settings_theme_dark">الوضع الداكن</string>
+    <string name="settings_theme_light">الوضع الفاتح</string>
+    <string name="settings_language">اللغة</string>
+    <string name="settings_language_ar">العربية (RTL)</string>
+    <string name="settings_language_en">English</string>
+    <string name="settings_preferences">التفضيلات</string>
+    <string name="settings_watermark_default">إظهار علامة كلمة المائية في التصميمات</string>
+    <string name="settings_about">عن تطبيق كلمة</string>
+    <string name="settings_version">الإصدار %1$s</string>
+    <string name="settings_privacy">حفظ محلي بالكامل بدون حساب أو تتبع أو أذونات غير ضرورية.</string>
+    <string name="settings_saved_stats">مكتبتك</string>
+    <string name="settings_total_quotes">إجمالي الاقتباسات</string>
+    <string name="settings_saved_favorites">المفضلة</string>
+    <string name="settings_clear_favorites">مسح جميع المفضلة</string>
+    <string name="settings_clear_dialog_title">مسح جميع المفضلة؟</string>
+    <string name="settings_clear_dialog_body">سيتم حذف جميع الاقتباسات من قائمة المفضلة، مع بقائها متاحة داخل أقسامها.</string>
+    <string name="settings_clear_confirm">مسح</string>
+    <string name="settings_favorites_cleared">تم مسح المفضلة</string>
+
+    <!-- Daily Quote Notifications -->
+    <string name="notification_channel_name">اقتباس اليوم</string>
+    <string name="notification_channel_desc">تذكير يومي باقتباس عربي ملهم من تطبيق كلمة</string>
+    <string name="notification_title">اقتباس اليوم • كلمة</string>
+    <string name="settings_notifications_section">التذكير اليومي</string>
+    <string name="settings_notifications_enable">إشعار اقتباس اليوم</string>
+    <string name="settings_notifications_enable_desc">استقبل اقتباساً عربياً ملهماً كل يوم</string>
+    <string name="settings_notifications_time">وقت التذكير</string>
+    <string name="settings_notifications_pick_time">اختر وقت التذكير</string>
+    <string name="settings_notifications_test">إرسال إشعار تجريبي</string>
+    <string name="settings_notifications_enabled_msg">تم تفعيل التذكير اليومي الساعة %1$s</string>
+    <string name="settings_notifications_disabled_msg">تم إيقاف التذكير اليومي</string>
+    <string name="settings_notifications_permission_denied">يرجى السماح بإذن الإشعارات لتفعيل التذكير اليومي.</string>
+    <string name="settings_notifications_test_sent">تم إرسال الإشعار التجريبي</string>
+</resources>

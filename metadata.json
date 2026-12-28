@@ -1,0 +1,6 @@
+{
+  "name": "KALIMA",
+  "description": "Discover, save, customize, and share beautiful Arabic quotes and social statuses with full RTL support and dark purple aesthetics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
